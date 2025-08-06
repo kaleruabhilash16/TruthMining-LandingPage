@@ -1,0 +1,30 @@
+.site-footer {
+  background: #0f1f3d;
+  color: white;
+  padding: 2rem 1rem;
+  margin-top: 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.site-footer h4 {
+  margin-bottom: 8px;
+}
+.site-footer ul {
+  list-style: none;
+  padding: 0;
+}
+.site-footer a {
+  color: #cfd8ff;
+  font-size: 0.9rem;
+}
+.bottom {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+}

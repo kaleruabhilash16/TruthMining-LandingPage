@@ -1,0 +1,21 @@
+.faq {
+  padding: 60px 1rem;
+  background: #f5f7fb;
+  color: #1f1f1f;
+}
+.faq-item {
+  background: white;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: 1px solid #d9e2ec;
+}
+.question {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+.answer {
+  margin-top: 8px;
+}

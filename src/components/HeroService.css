@@ -1,0 +1,116 @@
+:root {
+  --gradient-bg: linear-gradient(
+    135deg,
+    hsl(220 45% 15%) 10%,
+    hsl(200 50% 20%) 90%
+  );
+  --accent: 25 85% 55%;
+  --transition: 0.25s ease;
+}
+
+.hero-service {
+  position: relative;
+  padding: 120px 1rem 80px;
+  background: var(--gradient-bg);
+  background-size: cover;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+  height: 95vh;
+}
+
+.hero-service .inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.hero-service .badge {
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: bolder;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.hero-service h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin: 0.5rem 0;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-service p {
+  font-size: 1.125rem;
+  max-width: 680px;
+  margin: 12px auto 24px;
+  color: #e0e6f0;
+}
+
+.hero-service .buttons {
+  display: inline-flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: #dc2626;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  padding: 14px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Tablet and desktop responsive layout */
+@media (min-width: 768px) {
+  .hero-service {
+    padding: 40px 1rem 100px;
+  }
+
+  .hero-service .buttons {
+    gap: 20px;
+  }
+}
+
+/* Large screen layout - optional alternative layout */
+@media (min-width: 1200px) {
+  .hero-service {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+  }
+}

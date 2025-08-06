@@ -1,0 +1,24 @@
+.gallery {
+  padding: 60px 1rem;
+  background: #0f1f3d;
+  color: white;
+}
+.grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  margin-top: 1rem;
+}
+.thumb {
+  cursor: pointer;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.thumb img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.thumb:hover img {
+  transform: scale(1.05);
+}

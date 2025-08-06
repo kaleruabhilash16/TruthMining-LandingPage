@@ -1,0 +1,35 @@
+.founders {
+  padding: 60px 1rem;
+  background: #eef2f8;
+  color: #1f1f1f;
+}
+.founders .grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 1rem;
+}
+.founders .card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+.founders .photo img {
+  width: 100%;
+  object-fit: cover;
+}
+.founders .details {
+  padding: 1rem;
+}
+.founders .role {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 4px 0;
+}
+.founders .links a {
+  font-size: 0.8rem;
+  color: #0073e6;
+}

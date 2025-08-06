@@ -1,0 +1,27 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+.page-wrapper {
+  flex: 1; /* this makes the routed content area grow */
+  display: flex;
+  flex-direction: column;
+}
+:root {
+  --gradient-bg: linear-gradient(
+    135deg,
+    hsl(220 45% 15%) 10%,
+    hsl(200 50% 20%) 90%
+  );
+  --accent: 25 85% 55%;
+  --transition: 0.25s ease;
+}

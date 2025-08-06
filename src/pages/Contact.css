@@ -1,0 +1,29 @@
+.contact {
+  padding: 60px 1rem;
+  background: white;
+  color: #1f1f1f;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 1rem;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  font-size: 1rem;
+}
+.status {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: green;
+}

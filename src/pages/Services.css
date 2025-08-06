@@ -1,0 +1,18 @@
+.services {
+  padding: 60px 1rem;
+  background: #f5f7fb;
+  color: #1f1f1f;
+}
+.service-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+.service-card h2 {
+  margin-top: 0;
+}
+.service-card .btn-primary {
+  margin-top: 8px;
+}
